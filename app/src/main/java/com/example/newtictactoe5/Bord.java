@@ -19,6 +19,8 @@ public class Bord extends View {
     GameModule game;
     private Context context;
 
+
+
     public Bord(Context context)
     {
         super(context);
